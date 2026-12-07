@@ -1,0 +1,14 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Pull-request previews must pass tests before publishing.
+[context.deploy-preview]
+  command = "npm test && npm run build"
+
+# Non-PR branch publications remain disabled.
+[context.branch-deploy]
+  ignore = "exit 0"

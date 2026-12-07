@@ -1,0 +1,877 @@
+{
+  "format": "gluffy",
+  "version": 2,
+  "document": {
+  "contentType": "application/vnd.gluffy+json",
+  "version": "1",
+  "stage": {
+    "background": "#ffffff",
+    "width": 1600,
+    "height": 1000,
+    "nodeIndex": 21,
+    "autoFit": false,
+    "gridOn": true,
+    "snapToGrid": false,
+    "drawingGuidesOn": true,
+    "objects": [
+      {
+        "x": 60,
+        "y": 100,
+        "rotation": 0,
+        "id": 1,
+        "width": 120,
+        "height": 70,
+        "order": 0,
+        "lockAspectRatio": false,
+        "lockShape": false,
+        "hidden": false,
+        "layerId": "gluffy-default",
+        "linkMap": [],
+        "children": [
+          {
+            "x": 2,
+            "y": 0,
+            "rotation": 0,
+            "id": 2,
+            "width": 116,
+            "height": 70,
+            "order": "auto",
+            "lockAspectRatio": false,
+            "lockShape": false,
+            "hidden": false,
+            "layerId": "gluffy-default",
+            "linkMap": [],
+            "children": [],
+            "uid": null,
+            "graphic": {
+              "type": "Text",
+              "Text": {
+                "overflow": "none",
+                "paddingTop": 2,
+                "paddingRight": 2,
+                "paddingBottom": 2,
+                "paddingLeft": 2,
+                "type": "fixed",
+                "tid": null,
+                "valign": "middle",
+                "vposition": "none",
+                "hposition": "none",
+                "html": "<p style=\"text-align:center;\"><span style=\"font-family:Arial;font-size:16px;white-space:pre-wrap;\">straight</span></p>"
+              }
+            }
+          }
+        ],
+        "uid": "gluffy:object/shape.basic.basic_v1.default.rectangle",
+        "graphic": {
+          "type": "Shape",
+          "Shape": {
+            "tid": "gluffy:stencil/stencil.rectangle.basic_v1",
+            "strokeWidth": 2,
+            "strokeColor": "#334155",
+            "fillColor": "#ffffff",
+            "gradient": false,
+            "dashStyle": null,
+            "dropShadow": false,
+            "state": 0,
+            "opacity": 1,
+            "shadowX": 0,
+            "shadowY": 0
+          }
+        }
+      },
+      {
+        "x": 730,
+        "y": 170,
+        "rotation": 0,
+        "id": 3,
+        "width": 120,
+        "height": 70,
+        "order": 1,
+        "lockAspectRatio": false,
+        "lockShape": false,
+        "hidden": false,
+        "layerId": "gluffy-default",
+        "linkMap": [],
+        "children": [
+          {
+            "x": 2,
+            "y": 0,
+            "rotation": 0,
+            "id": 4,
+            "width": 116,
+            "height": 70,
+            "order": "auto",
+            "lockAspectRatio": false,
+            "lockShape": false,
+            "hidden": false,
+            "layerId": "gluffy-default",
+            "linkMap": [],
+            "children": [],
+            "uid": null,
+            "graphic": {
+              "type": "Text",
+              "Text": {
+                "overflow": "none",
+                "paddingTop": 2,
+                "paddingRight": 2,
+                "paddingBottom": 2,
+                "paddingLeft": 2,
+                "type": "fixed",
+                "tid": null,
+                "valign": "middle",
+                "vposition": "none",
+                "hposition": "none",
+                "html": "<p style=\"text-align:center;\"><span style=\"font-family:Arial;font-size:16px;white-space:pre-wrap;\">Destination</span></p>"
+              }
+            }
+          }
+        ],
+        "uid": "gluffy:object/shape.basic.basic_v1.default.rectangle",
+        "graphic": {
+          "type": "Shape",
+          "Shape": {
+            "tid": "gluffy:stencil/stencil.rectangle.basic_v1",
+            "strokeWidth": 2,
+            "strokeColor": "#334155",
+            "fillColor": "#ffffff",
+            "gradient": false,
+            "dashStyle": null,
+            "dropShadow": false,
+            "state": 0,
+            "opacity": 1,
+            "shadowX": 0,
+            "shadowY": 0
+          }
+        }
+      },
+      {
+        "id": 5,
+        "x": 180,
+        "y": 135,
+        "width": 550,
+        "height": 70,
+        "rotation": 0,
+        "uid": "gluffy:object/shape.basic.basic_v1.default.line",
+        "order": 2,
+        "layerId": "gluffy-default",
+        "hidden": false,
+        "lockShape": false,
+        "children": [
+          {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "id": 6,
+            "width": 180,
+            "height": 50,
+            "order": "auto",
+            "lockAspectRatio": false,
+            "lockShape": false,
+            "hidden": false,
+            "layerId": "gluffy-default",
+            "linkMap": [],
+            "children": [],
+            "uid": null,
+            "graphic": {
+              "type": "Text",
+              "Text": {
+                "overflow": "none",
+                "paddingTop": 2,
+                "paddingRight": 2,
+                "paddingBottom": 2,
+                "paddingLeft": 2,
+                "type": "fixed",
+                "tid": null,
+                "valign": "middle",
+                "vposition": "none",
+                "hposition": "none",
+                "html": "<p><span style=\"font-family:Arial;font-size:16px;color:#314d53;font-weight:bold;font-style:normal;text-decoration:none;white-space:pre-wrap;\">First label</span></p>"
+              }
+            },
+            "gluffyConnectorLabel": {
+              "position": 0.25
+            }
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "id": 7,
+            "width": 180,
+            "height": 50,
+            "order": "auto",
+            "lockAspectRatio": false,
+            "lockShape": false,
+            "hidden": false,
+            "layerId": "gluffy-default",
+            "linkMap": [],
+            "children": [],
+            "uid": null,
+            "graphic": {
+              "type": "Text",
+              "Text": {
+                "overflow": "none",
+                "paddingTop": 2,
+                "paddingRight": 2,
+                "paddingBottom": 2,
+                "paddingLeft": 2,
+                "type": "fixed",
+                "tid": null,
+                "valign": "middle",
+                "vposition": "none",
+                "hposition": "none",
+                "html": "<p><span style=\"font-family:Arial;font-size:16px;color:#314d53;font-weight:normal;font-style:italic;text-decoration:none;white-space:pre-wrap;\">Second label</span></p>"
+              }
+            },
+            "gluffyConnectorLabel": {
+              "position": 0.7374756018217307,
+              "offset": {
+                "x": 6.88841899804811,
+                "y": -54.123292127521154
+              }
+            }
+          }
+        ],
+        "graphic": {
+          "type": "Line",
+          "Line": {
+            "strokeWidth": 2,
+            "strokeColor": "#64748b",
+            "fillColor": "none",
+            "dashStyle": null,
+            "startArrow": 0,
+            "endArrow": 2,
+            "startArrowRotation": "auto",
+            "endArrowRotation": "auto",
+            "ortho": false,
+            "interpolationType": "linear",
+            "cornerRadius": null,
+            "controlPath": [
+              [
+                0,
+                0
+              ],
+              [
+                550,
+                70
+              ]
+            ],
+            "lockSegments": {}
+          }
+        },
+        "constraints": {
+          "constraints": [],
+          "startConstraint": {
+            "type": "StartPositionConstraint",
+            "StartPositionConstraint": {
+              "nodeId": 1,
+              "px": 1,
+              "py": 0.5
+            }
+          },
+          "endConstraint": {
+            "type": "EndPositionConstraint",
+            "EndPositionConstraint": {
+              "nodeId": 3,
+              "px": 0,
+              "py": 0.5
+            }
+          }
+        },
+        "gluffyConnector": {
+          "route": "straight",
+          "manual": false,
+          "startPort": "right",
+          "endPort": "left",
+          "startArrow": "none",
+          "endArrow": "triangle"
+        }
+      },
+      {
+        "x": 60,
+        "y": 350,
+        "rotation": 0,
+        "id": 8,
+        "width": 120,
+        "height": 70,
+        "order": 3,
+        "lockAspectRatio": false,
+        "lockShape": false,
+        "hidden": false,
+        "layerId": "gluffy-default",
+        "linkMap": [],
+        "children": [
+          {
+            "x": 2,
+            "y": 0,
+            "rotation": 0,
+            "id": 9,
+            "width": 116,
+            "height": 70,
+            "order": "auto",
+            "lockAspectRatio": false,
+            "lockShape": false,
+            "hidden": false,
+            "layerId": "gluffy-default",
+            "linkMap": [],
+            "children": [],
+            "uid": null,
+            "graphic": {
+              "type": "Text",
+              "Text": {
+                "overflow": "none",
+                "paddingTop": 2,
+                "paddingRight": 2,
+                "paddingBottom": 2,
+                "paddingLeft": 2,
+                "type": "fixed",
+                "tid": null,
+                "valign": "middle",
+                "vposition": "none",
+                "hposition": "none",
+                "html": "<p style=\"text-align:center;\"><span style=\"font-family:Arial;font-size:16px;white-space:pre-wrap;\">orthogonal</span></p>"
+              }
+            }
+          }
+        ],
+        "uid": "gluffy:object/shape.basic.basic_v1.default.rectangle",
+        "graphic": {
+          "type": "Shape",
+          "Shape": {
+            "tid": "gluffy:stencil/stencil.rectangle.basic_v1",
+            "strokeWidth": 2,
+            "strokeColor": "#334155",
+            "fillColor": "#ffffff",
+            "gradient": false,
+            "dashStyle": null,
+            "dropShadow": false,
+            "state": 0,
+            "opacity": 1,
+            "shadowX": 0,
+            "shadowY": 0
+          }
+        }
+      },
+      {
+        "x": 730,
+        "y": 420,
+        "rotation": 0,
+        "id": 10,
+        "width": 120,
+        "height": 70,
+        "order": 4,
+        "lockAspectRatio": false,
+        "lockShape": false,
+        "hidden": false,
+        "layerId": "gluffy-default",
+        "linkMap": [],
+        "children": [
+          {
+            "x": 2,
+            "y": 0,
+            "rotation": 0,
+            "id": 11,
+            "width": 116,
+            "height": 70,
+            "order": "auto",
+            "lockAspectRatio": false,
+            "lockShape": false,
+            "hidden": false,
+            "layerId": "gluffy-default",
+            "linkMap": [],
+            "children": [],
+            "uid": null,
+            "graphic": {
+              "type": "Text",
+              "Text": {
+                "overflow": "none",
+                "paddingTop": 2,
+                "paddingRight": 2,
+                "paddingBottom": 2,
+                "paddingLeft": 2,
+                "type": "fixed",
+                "tid": null,
+                "valign": "middle",
+                "vposition": "none",
+                "hposition": "none",
+                "html": "<p style=\"text-align:center;\"><span style=\"font-family:Arial;font-size:16px;white-space:pre-wrap;\">Destination</span></p>"
+              }
+            }
+          }
+        ],
+        "uid": "gluffy:object/shape.basic.basic_v1.default.rectangle",
+        "graphic": {
+          "type": "Shape",
+          "Shape": {
+            "tid": "gluffy:stencil/stencil.rectangle.basic_v1",
+            "strokeWidth": 2,
+            "strokeColor": "#334155",
+            "fillColor": "#ffffff",
+            "gradient": false,
+            "dashStyle": null,
+            "dropShadow": false,
+            "state": 0,
+            "opacity": 1,
+            "shadowX": 0,
+            "shadowY": 0
+          }
+        }
+      },
+      {
+        "id": 12,
+        "x": 180,
+        "y": 385,
+        "width": 550,
+        "height": 70,
+        "rotation": 0,
+        "uid": "gluffy:object/shape.basic.basic_v1.default.line",
+        "order": 5,
+        "layerId": "gluffy-default",
+        "hidden": false,
+        "lockShape": false,
+        "children": [
+          {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "id": 13,
+            "width": 180,
+            "height": 50,
+            "order": "auto",
+            "lockAspectRatio": false,
+            "lockShape": false,
+            "hidden": false,
+            "layerId": "gluffy-default",
+            "linkMap": [],
+            "children": [],
+            "uid": null,
+            "graphic": {
+              "type": "Text",
+              "Text": {
+                "overflow": "none",
+                "paddingTop": 2,
+                "paddingRight": 2,
+                "paddingBottom": 2,
+                "paddingLeft": 2,
+                "type": "fixed",
+                "tid": null,
+                "valign": "middle",
+                "vposition": "none",
+                "hposition": "none",
+                "html": "<p><span style=\"font-family:Arial;font-size:16px;color:#314d53;font-weight:bold;font-style:normal;text-decoration:none;white-space:pre-wrap;\">First label</span></p>"
+              }
+            },
+            "gluffyConnectorLabel": {
+              "position": 0.25
+            }
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "id": 14,
+            "width": 180,
+            "height": 50,
+            "order": "auto",
+            "lockAspectRatio": false,
+            "lockShape": false,
+            "hidden": false,
+            "layerId": "gluffy-default",
+            "linkMap": [],
+            "children": [],
+            "uid": null,
+            "graphic": {
+              "type": "Text",
+              "Text": {
+                "overflow": "none",
+                "paddingTop": 2,
+                "paddingRight": 2,
+                "paddingBottom": 2,
+                "paddingLeft": 2,
+                "type": "fixed",
+                "tid": null,
+                "valign": "middle",
+                "vposition": "none",
+                "hposition": "none",
+                "html": "<p><span style=\"font-family:Arial;font-size:16px;color:#314d53;font-weight:normal;font-style:italic;text-decoration:none;white-space:pre-wrap;\">Second label</span></p>"
+              }
+            },
+            "gluffyConnectorLabel": {
+              "position": 0.75,
+              "offset": {
+                "x": 0,
+                "y": -55
+              }
+            }
+          }
+        ],
+        "graphic": {
+          "type": "Line",
+          "Line": {
+            "strokeWidth": 2,
+            "strokeColor": "#64748b",
+            "fillColor": "none",
+            "dashStyle": null,
+            "startArrow": 0,
+            "endArrow": 2,
+            "startArrowRotation": "auto",
+            "endArrowRotation": "auto",
+            "ortho": true,
+            "interpolationType": "orthogonal",
+            "cornerRadius": null,
+            "controlPath": [
+              [
+                0,
+                0
+              ],
+              [
+                24,
+                0
+              ],
+              [
+                275,
+                0
+              ],
+              [
+                275,
+                70
+              ],
+              [
+                526,
+                70
+              ],
+              [
+                550,
+                70
+              ]
+            ],
+            "lockSegments": {}
+          }
+        },
+        "constraints": {
+          "constraints": [],
+          "startConstraint": {
+            "type": "StartPositionConstraint",
+            "StartPositionConstraint": {
+              "nodeId": 8,
+              "px": 1,
+              "py": 0.5
+            }
+          },
+          "endConstraint": {
+            "type": "EndPositionConstraint",
+            "EndPositionConstraint": {
+              "nodeId": 10,
+              "px": 0,
+              "py": 0.5
+            }
+          }
+        },
+        "gluffyConnector": {
+          "route": "orthogonal",
+          "manual": false,
+          "startPort": "right",
+          "endPort": "left",
+          "startArrow": "none",
+          "endArrow": "triangle"
+        }
+      },
+      {
+        "x": 60,
+        "y": 600,
+        "rotation": 0,
+        "id": 15,
+        "width": 120,
+        "height": 70,
+        "order": 6,
+        "lockAspectRatio": false,
+        "lockShape": false,
+        "hidden": false,
+        "layerId": "gluffy-default",
+        "linkMap": [],
+        "children": [
+          {
+            "x": 2,
+            "y": 0,
+            "rotation": 0,
+            "id": 16,
+            "width": 116,
+            "height": 70,
+            "order": "auto",
+            "lockAspectRatio": false,
+            "lockShape": false,
+            "hidden": false,
+            "layerId": "gluffy-default",
+            "linkMap": [],
+            "children": [],
+            "uid": null,
+            "graphic": {
+              "type": "Text",
+              "Text": {
+                "overflow": "none",
+                "paddingTop": 2,
+                "paddingRight": 2,
+                "paddingBottom": 2,
+                "paddingLeft": 2,
+                "type": "fixed",
+                "tid": null,
+                "valign": "middle",
+                "vposition": "none",
+                "hposition": "none",
+                "html": "<p style=\"text-align:center;\"><span style=\"font-family:Arial;font-size:16px;white-space:pre-wrap;\">curved</span></p>"
+              }
+            }
+          }
+        ],
+        "uid": "gluffy:object/shape.basic.basic_v1.default.rectangle",
+        "graphic": {
+          "type": "Shape",
+          "Shape": {
+            "tid": "gluffy:stencil/stencil.rectangle.basic_v1",
+            "strokeWidth": 2,
+            "strokeColor": "#334155",
+            "fillColor": "#ffffff",
+            "gradient": false,
+            "dashStyle": null,
+            "dropShadow": false,
+            "state": 0,
+            "opacity": 1,
+            "shadowX": 0,
+            "shadowY": 0
+          }
+        }
+      },
+      {
+        "x": 730,
+        "y": 670,
+        "rotation": 0,
+        "id": 17,
+        "width": 120,
+        "height": 70,
+        "order": 7,
+        "lockAspectRatio": false,
+        "lockShape": false,
+        "hidden": false,
+        "layerId": "gluffy-default",
+        "linkMap": [],
+        "children": [
+          {
+            "x": 2,
+            "y": 0,
+            "rotation": 0,
+            "id": 18,
+            "width": 116,
+            "height": 70,
+            "order": "auto",
+            "lockAspectRatio": false,
+            "lockShape": false,
+            "hidden": false,
+            "layerId": "gluffy-default",
+            "linkMap": [],
+            "children": [],
+            "uid": null,
+            "graphic": {
+              "type": "Text",
+              "Text": {
+                "overflow": "none",
+                "paddingTop": 2,
+                "paddingRight": 2,
+                "paddingBottom": 2,
+                "paddingLeft": 2,
+                "type": "fixed",
+                "tid": null,
+                "valign": "middle",
+                "vposition": "none",
+                "hposition": "none",
+                "html": "<p style=\"text-align:center;\"><span style=\"font-family:Arial;font-size:16px;white-space:pre-wrap;\">Destination</span></p>"
+              }
+            }
+          }
+        ],
+        "uid": "gluffy:object/shape.basic.basic_v1.default.rectangle",
+        "graphic": {
+          "type": "Shape",
+          "Shape": {
+            "tid": "gluffy:stencil/stencil.rectangle.basic_v1",
+            "strokeWidth": 2,
+            "strokeColor": "#334155",
+            "fillColor": "#ffffff",
+            "gradient": false,
+            "dashStyle": null,
+            "dropShadow": false,
+            "state": 0,
+            "opacity": 1,
+            "shadowX": 0,
+            "shadowY": 0
+          }
+        }
+      },
+      {
+        "id": 19,
+        "x": 180,
+        "y": 635,
+        "width": 550,
+        "height": 70,
+        "rotation": 0,
+        "uid": "gluffy:object/shape.basic.basic_v1.default.line",
+        "order": 8,
+        "layerId": "gluffy-default",
+        "hidden": false,
+        "lockShape": false,
+        "children": [
+          {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "id": 20,
+            "width": 180,
+            "height": 50,
+            "order": "auto",
+            "lockAspectRatio": false,
+            "lockShape": false,
+            "hidden": false,
+            "layerId": "gluffy-default",
+            "linkMap": [],
+            "children": [],
+            "uid": null,
+            "graphic": {
+              "type": "Text",
+              "Text": {
+                "overflow": "none",
+                "paddingTop": 2,
+                "paddingRight": 2,
+                "paddingBottom": 2,
+                "paddingLeft": 2,
+                "type": "fixed",
+                "tid": null,
+                "valign": "middle",
+                "vposition": "none",
+                "hposition": "none",
+                "html": "<p><span style=\"font-family:Arial;font-size:16px;color:#314d53;font-weight:bold;font-style:normal;text-decoration:none;white-space:pre-wrap;\">First label</span></p>"
+              }
+            },
+            "gluffyConnectorLabel": {
+              "position": 0.25
+            }
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "id": 21,
+            "width": 180,
+            "height": 50,
+            "order": "auto",
+            "lockAspectRatio": false,
+            "lockShape": false,
+            "hidden": false,
+            "layerId": "gluffy-default",
+            "linkMap": [],
+            "children": [],
+            "uid": null,
+            "graphic": {
+              "type": "Text",
+              "Text": {
+                "overflow": "none",
+                "paddingTop": 2,
+                "paddingRight": 2,
+                "paddingBottom": 2,
+                "paddingLeft": 2,
+                "type": "fixed",
+                "tid": null,
+                "valign": "middle",
+                "vposition": "none",
+                "hposition": "none",
+                "html": "<p><span style=\"font-family:Arial;font-size:16px;color:#314d53;font-weight:normal;font-style:italic;text-decoration:none;white-space:pre-wrap;\">Second label</span></p>"
+              }
+            },
+            "gluffyConnectorLabel": {
+              "position": 0.7380494742729671,
+              "offset": {
+                "x": 6.598989863316888,
+                "y": -54.19650413038835
+              }
+            }
+          }
+        ],
+        "graphic": {
+          "type": "Line",
+          "Line": {
+            "strokeWidth": 2,
+            "strokeColor": "#64748b",
+            "fillColor": "none",
+            "dashStyle": null,
+            "startArrow": 0,
+            "endArrow": 2,
+            "startArrowRotation": "auto",
+            "endArrowRotation": "auto",
+            "ortho": false,
+            "interpolationType": "quadratic",
+            "cornerRadius": null,
+            "controlPath": [
+              [
+                0,
+                0
+              ],
+              [
+                550,
+                70
+              ]
+            ],
+            "lockSegments": {}
+          }
+        },
+        "constraints": {
+          "constraints": [],
+          "startConstraint": {
+            "type": "StartPositionConstraint",
+            "StartPositionConstraint": {
+              "nodeId": 15,
+              "px": 1,
+              "py": 0.5
+            }
+          },
+          "endConstraint": {
+            "type": "EndPositionConstraint",
+            "EndPositionConstraint": {
+              "nodeId": 17,
+              "px": 0,
+              "py": 0.5
+            }
+          }
+        },
+        "gluffyConnector": {
+          "route": "curved",
+          "manual": false,
+          "startPort": "right",
+          "endPort": "left",
+          "startArrow": "none",
+          "endArrow": "triangle"
+        }
+      }
+    ],
+    "layers": [
+      {
+        "guid": "gluffy-default",
+        "order": 0,
+        "name": "Layer 1",
+        "active": true,
+        "locked": false,
+        "visible": true
+      }
+    ],
+    "shapeStyles": {},
+    "lineStyles": {},
+    "textStyles": {}
+  },
+  "metadata": {
+    "title": "Connector labels",
+    "revision": 0,
+    "exportBorder": false
+  },
+  "embeddedResources": {
+    "index": 0,
+    "resources": []
+  }
+}
+}
